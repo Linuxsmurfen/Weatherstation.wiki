@@ -28,3 +28,4 @@ Under construction..
 * [https://github.com/bonjour81/station_meteo](https://github.com/bonjour81/station_meteo)
 * [https://github.com/bonjour81/ESP8266-MQTT-WEEWX/wiki/Wind-direction-sensor](https://github.com/bonjour81/ESP8266-MQTT-WEEWX/wiki/Wind-direction-sensor)
 * [https://www.youtube.com/watch?v=emE6yWWQUHg](https://www.youtube.com/watch?v=emE6yWWQUHg)
+* [https://github.com/zpukr/esp8266-WindStation](https://github.com/zpukr/esp8266-WindStation)
