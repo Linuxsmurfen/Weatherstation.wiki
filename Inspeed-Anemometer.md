@@ -2,6 +2,8 @@
 
 Wind speed measurement will be done using an Inspeed Vortex anemometer.
 
+![](https://github.com/Linuxsmurfen/Weatherstation-ESP8266/blob/master/docs/inspeed.png)
+
 Anemometer with 3 cup rotor
 * Measures wind speeds of 3 to 125+ MPH.
 * Rugged Delrin body with bronze and Rulon bushings.
