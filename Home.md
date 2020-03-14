@@ -1,5 +1,7 @@
 ## Welcome to the Weatherstation-ESP8266 wiki!
 
+A attempt to build a weatherstation that can replace the raspberry PI running [oww](http://oww.sourceforge.net/)
+
 Features
 * Over the air update
 * Send data to wunderground
