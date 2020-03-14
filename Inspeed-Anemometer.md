@@ -21,3 +21,8 @@ Where:
 * WS=wind speed in miles per hour
 * C=counts
 * T=time interval over which counts are measured
+
+
+### Connect
+* ?        - Black wire
+* Counter  - Red wire
