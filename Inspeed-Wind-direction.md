@@ -1,5 +1,7 @@
 ## Inspeed Wind direction
 
+![](https://github.com/Linuxsmurfen/Weatherstation-ESP8266/blob/master/docs/inspeed.png)
+
 Wind vane uses Hall effects
 * Wind direction resolution higher than one degree.
 * Zero dead band. Many potentiometer wind vanes have a dead spot of several degrees.
