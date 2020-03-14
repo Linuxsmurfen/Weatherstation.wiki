@@ -21,3 +21,8 @@ Where:
 * D=wind direction in degrees
 * VAD=wind vane output voltage
 * VDD=supply voltage
+
+### Connect
+* +5v - Red wire
+* A/D - White wire
+* GND - Black wire
