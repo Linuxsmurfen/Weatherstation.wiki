@@ -2,6 +2,11 @@
 
 Wind speed measurement will be done using an Inspeed Vortex anemometer.
 
+Anemometer with 3 cup rotor
+* Measures wind speeds of 3 to 125+ MPH.
+* Rugged Delrin body with bronze and Rulon bushings.
+* Sapphire bearing to minimize wear.
+
 ### Technical summary
 * Reed contact (1 pulse per turn)
 * 2.5 mph per Hz (1 Hz = 1 pulse/second)
