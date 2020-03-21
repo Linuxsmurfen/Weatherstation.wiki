@@ -13,10 +13,8 @@ Sensors
 1. Inspeed Anemometer
 2. Inspeed Wind direction
 3. Rain gauge
-4. Humidity+Pressure
-5. Outside Temperature
-6. (Air Quality)
-7. (Lightning)
+4. Outside Temperature
+5. (Lightning)
 
 ### 1. Architecture
 Under construction..
