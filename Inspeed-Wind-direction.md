@@ -26,3 +26,9 @@ Where:
 * +5v - Red wire
 * A/D - White wire
 * GND - Black wire
+
+
+### Notes
+- The E-Vane requires an input of 5 VDC and provides an analog output of 5% to 95% of the input voltage.
+- The E-Vane requires 2.7-5.5 volts DC for power.  
+   CAUTION: some power supplies - even regulated - can generate spikes that will destroy the Hall sensor.  
