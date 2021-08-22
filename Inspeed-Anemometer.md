@@ -26,3 +26,7 @@ Where:
 ### Connect
 * ?        - Black wire
 * Counter  - Red wire
+
+
+### Notes
+You can rotate the anemometer one revolution and count the number of pulses it generates. You can do this with a DVM if you do not have a scope or counter. If you have 8 pulses per rev you have the optical unit, if you have 4 per rev you have the Hall effect type and if there is only one pulse per rev you have the reed switch.
