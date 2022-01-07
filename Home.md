@@ -35,3 +35,5 @@ Under construction..
 * [https://github.com/zpukr/esp8266-WindStation](https://github.com/zpukr/esp8266-WindStation)
 * [https://www.instructables.com/NodeMCU-Wireless-Weather-Station](https://www.instructables.com/NodeMCU-Wireless-Weather-Station)
 * https://gist.github.com/ProfJayHam/7792782
+* https://www.instructables.com/Arduino-Weathercloud-Weather-Station/
+* https://www.hackster.io/rimvydas-pocius/iot-personal-nodemcu-esp12-wifi-wireless-weather-station-9d7f95
